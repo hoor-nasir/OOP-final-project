@@ -1,0 +1,6 @@
+1|1|1|Al-Fatiha|بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ|In the name of Allah, the Entirely Merciful, the Especially Merciful.|Arabic-English
+2|2|155|Al-Baqarah|وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِنَ الْأَمْوَالِ وَالْأَنْفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ|And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient.|Arabic-English
+3|94|5|Ash-Sharh|فَإِنَّ مَعَ الْعُسْرِ يُسْرًا|For indeed, with hardship [will be] ease.|Arabic-English
+4|13|28|Ar-Ra'd|الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ|Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.|Arabic-English
+5|39|53|Az-Zumar|قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ|Say, "O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah.|Arabic-English
+6|20|132|Taha|وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا|And enjoin prayer upon your family [and people] and be steadfast therein.|Arabic-English

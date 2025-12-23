@@ -1,0 +1,7 @@
+Sad|Feeling down or unhappy|2,5
+Anxious|Feeling worried or nervous|3,4
+Depressed|Feeling extremely sad or hopeless|5,3
+Stressed|Feeling overwhelmed or under pressure|3,4,6
+Happy|Feeling joyful or content|1,4
+Hopeless|Feeling without hope|5,3
+Peaceful|Feeling calm and serene|4,1
